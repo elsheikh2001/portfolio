@@ -1052,8 +1052,8 @@
 </head>
 <body>
     <div class="social-sidebar">
-        <a href="https://www.linkedin.com/in/ahmed-ragab2001/" target="_blank" class="social-icon linkedin" id="sidebarLinkedin"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://wa.me/+201119880367" target="_blank" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-ragab2001/" target="_blank" rel="noopener noreferrer" class="social-icon linkedin" id="sidebarLinkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://wa.me/+201119880367" target="_blank" rel="noopener noreferrer" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
         <a href="tel:+201119880367" class="social-icon phone"><i class="fas fa-phone-alt"></i></a>
         <a href="mailto:elsheikh1721@gmail.com" class="social-icon email"><i class="fas fa-envelope"></i></a>
     </div>
@@ -1082,7 +1082,7 @@
             <p id="heroDesc">Turning raw data into actionable insights. Specialized in Python, SQL, Power BI and statistical modeling to drive data-informed decisions.</p>
             <div class="btns">
                 <button class="btn-p" id="projectsBtn" onclick="scrollToSection('projects')">View Projects</button>
-                <a href="https://drive.google.com/file/d/1ga8MjmrYXiNKI8O_cgGDUNbE67mMr9DY/view?usp=sharing" target="_blank" class="btn-o" id="cvBtn"><i class="fas fa-file-pdf"></i>CV</a>
+                <a href="https://drive.google.com/file/d/1ga8MjmrYXiNKI8O_cgGDUNbE67mMr9DY/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-o" id="cvBtn"><i class="fas fa-file-pdf"></i>CV</a>
             </div>
         </div>
         <div class="avatar">
@@ -1129,9 +1129,9 @@
             </div>
             <div class="cbtns">
                 <a href="tel:+201119880367" class="cbtn p" id="callBtn"><i class="fas fa-phone-alt"></i> Call Me</a>
-                <a href="https://www.linkedin.com/in/ahmed-ragab2001/" target="_blank" class="cbtn" id="linkedinBtn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://www.linkedin.com/in/ahmed-ragab2001/" target="_blank" rel="noopener noreferrer" class="cbtn" id="linkedinBtn"><i class="fab fa-linkedin"></i> LinkedIn</a>
                 <a href="mailto:elsheikh1721@gmail.com" class="cbtn" id="emailBtn"><i class="fas fa-envelope"></i> Email</a>
-                <a href="https://wa.me/+201119880367" target="_blank" class="cbtn" id="whatsappBtn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://wa.me/+201119880367" target="_blank" rel="noopener noreferrer" class="cbtn" id="whatsappBtn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
             </div>
         </div>
     </section>
@@ -1316,7 +1316,7 @@
                 issuerAr: "وزارة الاتصالات - مبادرة رواد مصر الرقمية (مقدمة من OTO Courses)",
                 dateEn: "04/2024 – 10/2024",
                 dateAr: "أبريل 2024 – أكتوبر 2024",
-                linkedinUrl: "",
+                linkedinUrl: "https://lnkd.in/p/e-NcgDfz",
                 driveUrl: CERT_DRIVE_LINKS.depienglish,
                 githubUrl: "#"},
             powerbi: {
@@ -1362,10 +1362,7 @@
                 dateAr: "يوليو 2022 – مارس 2024",
                 linkedinUrl: MY_LINKEDIN_URL,
                 driveUrl: CERT_DRIVE_LINKS.army,
-                githubUrl: "#"
-            }
-        };
-
+                githubUrl: "#"}};
         const skillsData = [
             { name: "Excel", nameAr: "إكسل", percent: 95, icon: "fas fa-file-excel", sub: "Pivot Table · VBA · Functions · Power Query · Dashboard", subAr: "بيفوت · VBA · باور كويري ·  دوال · لوحات تحكم", color: "#1d7240" },
             { name: "Power BI", nameAr: "باور بي آي", percent: 80, icon: "fas fa-chart-line", sub: "DAX · Power Query · Dashboard", subAr: "داكس · باور كويري · لوحات تحكم", color: "#f2c811" },
@@ -1374,9 +1371,7 @@
             { name: "SQL", nameAr: "SQL", percent: 70, icon: "fas fa-database", sub: "Databases · Queries · Data Model · Data Analysis", subAr: "قواعد البيانات · الاستعلامات · نمذجة البيانات · تحليل البيانات", color: "#f29111" },
             { name: "Statistical Analysis", nameAr: "التحليل الإحصائي", percent: 70, icon: "fas fa-chart-simple", sub: "Statistics · Data Insights · Reporting", subAr: "الإحصاء · تحليل البيانات · إعداد التقارير", color: "#276dc3" },
             { name: "Microsoft Office", nameAr: "مايكروسوفت أوفيس", percent: 95, icon: "fas fa-microsoft", sub: "Word · PowerPoint · Excel · Access", subAr: "وورد · باوربوينت · إكسل · اكسيس", color: "#e67e22" }];
-
-        const experienceData = [
-            {
+        const experienceData = [{
                 title: "E-commerce Marketplace Operations Specialist",
                 titleAr: "أخصائي عمليات الأسواق الإلكترونية",
                 company: "More Electronics",
@@ -1387,14 +1382,11 @@
                 desc: [
                     "Sync inventory quantities from Odoo and manage product listings across Amazon, Noon, and Jumia.",
                     "Monitor competitor prices daily and adjust product prices to stay competitive.",
-                    "Implement pricing strategies to win the Buy Box and issue customer invoices directly from Odoo."
-                ],
+                    "Implement pricing strategies to win the Buy Box and issue customer invoices directly from Odoo."],
                 descAr: [
                     "مزامنة كميات المخزون من Odoo وإدارة قوائم المنتجات عبر Amazon و Noon و Jumia.",
                     "مراقبة أسعار المنافسين يومياً وتعديل أسعار المنتجات للحفاظ على القدرة التنافسية.",
-                    "تنفيذ استراتيجيات التسعير للفوز بصندوق الشراء وإصدار فواتير العملاء مباشرة من Odoo."
-                ]
-            },
+                    "تنفيذ استراتيجيات التسعير للفوز بصندوق الشراء وإصدار فواتير العملاء مباشرة من Odoo."]},
             {
                 title: "Data Analyst",
                 titleAr: "محلل بيانات",
@@ -1405,13 +1397,10 @@
                 icon: "fas fa-chart-line",
                 desc: [
                     "Developed dashboards for planning and cost departments to visualize order priorities and track actual costs used in production.",
-                    "Presented data insights to the team to help determine the most critical orders based on cost and planning requirements."
-                ],
+                    "Presented data insights to the team to help determine the most critical orders based on cost and planning requirements."],
                 descAr: [
                     "تطوير لوحات تحكم لإدارتي التخطيط والتكاليف لتصور أولويات الطلبات وتتبع التكاليف الفعلية المستخدمة في الإنتاج.",
-                    "تقديم رؤى البيانات للفريق للمساعدة في تحديد الطلبات الأكثر أهمية بناءً على متطلبات التكلفة والتخطيط."
-                ]
-            },
+                    "تقديم رؤى البيانات للفريق للمساعدة في تحديد الطلبات الأكثر أهمية بناءً على متطلبات التكلفة والتخطيط."]},
             {
                 title: "Sales",
                 titleAr: "مبيعات",
@@ -1426,9 +1415,7 @@
                 ],
                 descAr: [
                     "العمل على زيادة المبيعات من خلال التواصل مع العملاء وتقديم خدمة مخصصة، بالإضافة إلى استخدام Excel للمساعدة في تقليل المخزون الزائد.",
-                    "إنشاء عروض مبيعات جعلت معلومات المنتج أوضح للعملاء، مما أدى إلى تحسين رضاهم وعودتهم."
-                ]
-            },
+                    "إنشاء عروض مبيعات جعلت معلومات المنتج أوضح للعملاء، مما أدى إلى تحسين رضاهم وعودتهم."]},
             {
                 title: "Data Entry / Accountant",
                 titleAr: "إدخال بيانات / محاسب",
@@ -1440,14 +1427,11 @@
                 desc: [
                     "Entered and reviewed data daily, double-checking for accuracy before submitting.",
                     "Managed financial records and generated reports to support better financial tracking.",
-                    "Improved how data was collected across teams, making operations run more smoothly."
-                ],
+                    "Improved how data was collected across teams, making operations run more smoothly."],
                 descAr: [
                     "إدخال ومراجعة البيانات يومياً، والتدقيق المزدوج للتأكد من الدقة قبل التقديم.",
                     "إدارة السجلات المالية وإنشاء تقارير لدعم التتبع المالي بشكل أفضل.",
-                    "تحسين طريقة جمع البيانات عبر الفرق، مما جعل العمليات تسير بسلاسة أكبر."
-                ]
-            },
+                    "تحسين طريقة جمع البيانات عبر الفرق، مما جعل العمليات تسير بسلاسة أكبر."]},
             {
                 title: "Cashier & Accountant",
                 titleAr: "أمين صندوق ومحاسب",
@@ -1459,30 +1443,21 @@
                 desc: [
                     "Managed daily cash transactions and provided customer service.",
                     "Prepared financial reports and handled accounts receivable/payable.",
-                    "Assisted with inventory control, monthly reconciliations, and data entry of financial records."
-                ],
+                    "Assisted with inventory control, monthly reconciliations, and data entry of financial records."],
                 descAr: [
                     "إدارة المعاملات النقدية اليومية وتقديم خدمة العملاء.",
                     "إعداد التقارير المالية والتعامل مع حسابات المدينين والدائنين.",
-                    "المساعدة في مراقبة المخزون والتسويات الشهرية وإدخال البيانات للسجلات المالية."
-                ]
-            }
-        ];
-        
+                    "المساعدة في مراقبة المخزون والتسويات الشهرية وإدخال البيانات للسجلات المالية."]}];
         let currentLang = 'en';
         let currentModalData = { images: [], currentIndex: 0, fullscreenImages: [], fullscreenCurrentIndex: 0 };
         let currentModalType = null;
         let currentModalId = null;
         let currentListKeys = [];
-        
         function scrollToSection(id) { document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }); }
         function setRTL(isRTL) { if(isRTL) { document.body.classList.add('rtl'); document.documentElement.setAttribute('dir', 'rtl'); } else { document.body.classList.remove('rtl'); document.documentElement.setAttribute('dir', 'ltr'); } }
-        
         function renderSkills() {
             const isAr = currentLang === 'ar';
-            document.getElementById('skillsContainer').innerHTML = skillsData.map(s => `<div class="sk" style="--sc:${s.color}"><div class="sk-icon"><i class="${s.icon}"></i></div><div class="sk-name">${isAr ? s.nameAr : s.name}</div><div class="sk-bar"><div class="sk-fill" style="width:${s.percent}%"></div></div><div class="sk-sub">${isAr ? s.subAr : s.sub}</div></div>`).join('');
-        }
-        
+            document.getElementById('skillsContainer').innerHTML = skillsData.map(s => `<div class="sk" style="--sc:${s.color}"><div class="sk-icon"><i class="${s.icon}"></i></div><div class="sk-name">${isAr ? s.nameAr : s.name}</div><div class="sk-bar"><div class="sk-fill" style="width:${s.percent}%"></div></div><div class="sk-sub">${isAr ? s.subAr : s.sub}</div></div>`).join('');}
         function renderExperience() {
             const isAr = currentLang === 'ar';
             document.getElementById('expContainer').innerHTML = experienceData.map(e => `<div class="exp-item"><div class="exp-icon"><i class="${e.icon}"></i></div><div class="exp-info"><div class="exp-title">${isAr ? e.titleAr : e.title}</div><div class="exp-company">${isAr ? e.companyAr : e.company}</div><div class="exp-date">${isAr ? e.dateAr : e.date}</div><ul class="exp-desc">${(isAr ? e.descAr : e.desc).map(d => `<li>${d}</li>`).join('')}</ul></div></div>`).join('');
@@ -1494,38 +1469,36 @@
                 const c = certDetails[key]; 
                 const certIconsHtml = `
                     <div class="cert-icons">
-                        <a href="${c.linkedinUrl}" target="_blank" class="cert-icon-link linkedin-icon" onclick="event.stopPropagation()">
+                        <a href="${c.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link linkedin-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="${c.driveUrl}" target="_blank" class="cert-icon-link drive-icon" onclick="event.stopPropagation()">
+                        <a href="${c.driveUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link drive-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-google-drive"></i>
                         </a>
-                        <a href="${c.githubUrl}" target="_blank" class="cert-icon-link github-icon" onclick="event.stopPropagation()">
+                        <a href="${c.githubUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link github-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-github"></i>
                         </a>
                     </div>
                 `;
                 
                 return `<div class="cert-card" onclick="openCertModal('${key}')"><img src="${c.images[0]}" class="cert-img" onerror="this.style.display='none'; this.parentNode.querySelector('.cert-placeholder').style.display='flex';"><div class="cert-placeholder" style="display:none;"><i class="fas fa-certificate"></i></div><div class="ph"><div class="ptag">${isAr ? 'شهادة' : 'Certificate'}</div><div class="ptitle">${isAr ? c.titleAr : c.titleEn}</div><div class="pdesc">${isAr ? c.issuerAr : c.issuerEn}</div><div class="exp-date">${isAr ? c.dateAr : c.dateEn}</div></div><div class="pf pf-with-icons"><div class="pf-techs">${c.tech.slice(0,3).map(t => `<span class="tb">${t}</span>`).join('')}</div>${certIconsHtml}</div></div>`; 
-            }).join('');
-        }
-
+            }).join('');}
         function renderProjects() {
             const isAr = currentLang === 'ar';
             document.getElementById('projectsContainer').innerHTML = Object.keys(projectDetails).map(key => { 
                 const p = projectDetails[key]; 
                 const iconsHtml = `
                     <div class="project-icons">
-                        <a href="${p.linkedinUrl}" target="_blank" class="project-icon-link linkedin-icon" onclick="event.stopPropagation()">
+                        <a href="${p.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link linkedin-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="${p.powerbiUrl}" target="_blank" class="project-icon-link powerbi-icon" onclick="event.stopPropagation()">
+                        <a href="${p.powerbiUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link powerbi-icon" onclick="event.stopPropagation()">
                             <i class="fas fa-chart-bar"></i>
                         </a>
-                        <a href="${p.githubUrl}" target="_blank" class="project-icon-link github-icon" onclick="event.stopPropagation()">
+                        <a href="${p.githubUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link github-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-github"></i>
                         </a>
-                        <a href="${p.driveUrl}" target="_blank" class="project-icon-link drive-icon" onclick="event.stopPropagation()">
+                        <a href="${p.driveUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link drive-icon" onclick="event.stopPropagation()">
                             <i class="fab fa-google-drive"></i>
                         </a>
                     </div>
@@ -1535,16 +1508,12 @@
                 const displayTag = isAr ? (p.tagAr || p.tech[0]) : (p.tag || p.tech[0]);
                 
                 return `<div class="pc" onclick="openProjectModal('${key}')"><img src="${p.images[0]}" class="project-img" onerror="this.style.display='none'; this.parentNode.querySelector('.project-placeholder').style.display='flex';"><div class="project-placeholder" style="display:none;"><i class="fas fa-chart-line"></i></div><div class="ph"><div class="ptag">${displayTag}</div><div class="ptitle">${isAr ? p.titleAr : p.titleEn}</div><div class="pdesc">${(isAr ? p.descAr : p.descEn).substring(0, 80)}...</div></div><div class="pf pf-with-icons"><div class="pf-techs">${p.tech.slice(0,3).map(t => `<span class="tb">${t}</span>`).join('')}</div>${iconsHtml}</div></div>`; 
-            }).join('');
-        }
-
+            }).join('');}
         function renderChallengeSection(p, isAr) {
             const ch = isAr ? p.challengesAr : p.challengesEn;
             if(!ch) return '';
             const insights = ch.insights.split('\n').filter(l=>l.trim());
-            return `<div class="challenge-section"><div class="challenge-header">${isAr ? 'التحديات والحلول' : 'Challenges & Solutions'}</div><div class="challenge-content"><div class="challenge-item"><div class="challenge-title">${isAr ? 'التحدي:' : 'Challenge:'}</div><div class="challenge-text">${ch.problem}</div></div><div class="challenge-item"><div class="challenge-title">${isAr ? 'الحل:' : 'Solution:'}</div><div class="challenge-text">${ch.solution}</div></div><div class="insight-item"><div class="challenge-title">${isAr ? 'الرؤى:' : 'Key Insights:'}</div><div class="insight-text">${insights.map(l=>`• ${l}`).join('<br>')}</div></div></div></div>`;
-        }
-
+            return `<div class="challenge-section"><div class="challenge-header">${isAr ? 'التحديات والحلول' : 'Challenges & Solutions'}</div><div class="challenge-content"><div class="challenge-item"><div class="challenge-title">${isAr ? 'التحدي:' : 'Challenge:'}</div><div class="challenge-text">${ch.problem}</div></div><div class="challenge-item"><div class="challenge-title">${isAr ? 'الحل:' : 'Solution:'}</div><div class="challenge-text">${ch.solution}</div></div><div class="insight-item"><div class="challenge-title">${isAr ? 'الرؤى:' : 'Key Insights:'}</div><div class="insight-text">${insights.map(l=>`• ${l}`).join('<br>')}</div></div></div></div>`;}
         function buildGalleryUI(images, idx) {
             if(!images.length) return '<div class="project-placeholder" style="height:300px;"><i class="fas fa-image"></i></div>';
             const hasMultiple = images.length > 1;
@@ -1579,12 +1548,14 @@
             } 
         }
         
-        function closeFullscreen() { 
-            document.getElementById('fullscreenViewer').style.display = 'none'; 
-            document.body.style.overflow = 'auto'; 
+        function closeFullscreen() {
+            document.getElementById('fullscreenViewer').style.display = 'none';
+            const modalIsOpen = document.getElementById('projectModal').style.display === 'flex';
+            document.body.style.overflow = modalIsOpen ? 'hidden' : 'auto';
         }
         
         function fullscreenPrevImage() {
+            if (!currentModalData.fullscreenImages.length) return;
             let idx = currentModalData.fullscreenCurrentIndex - 1;
             if(idx < 0) idx = currentModalData.fullscreenImages.length - 1;
             currentModalData.fullscreenCurrentIndex = idx;
@@ -1592,6 +1563,7 @@
         }
         
         function fullscreenNextImage() {
+            if (!currentModalData.fullscreenImages.length) return;
             let idx = currentModalData.fullscreenCurrentIndex + 1;
             if(idx >= currentModalData.fullscreenImages.length) idx = 0;
             currentModalData.fullscreenCurrentIndex = idx;
@@ -1626,11 +1598,7 @@
                 if(currentModalType === 'project') {
                     renderModalContent('project', newId);
                 } else {
-                    renderModalContent('cert', newId);
-                }
-            }
-        }
-        
+                    renderModalContent('cert', newId);}}}
         function renderModalContent(type, id) {
             const isAr = currentLang === 'ar';
             const data = type === 'project' ? projectDetails[id] : certDetails[id];
@@ -1643,15 +1611,15 @@
             
             const iconsHtml = type === 'project' 
                 ? `<div class="project-icons" style="justify-content:flex-start; margin-left:0;">
-                    <a href="${data.linkedinUrl}" target="_blank" class="project-icon-link linkedin-icon"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="${data.powerbiUrl}" target="_blank" class="project-icon-link powerbi-icon"><i class="fas fa-chart-bar"></i></a>
-                    <a href="${data.githubUrl}" target="_blank" class="project-icon-link github-icon"><i class="fab fa-github"></i></a>
-                    <a href="${data.driveUrl}" target="_blank" class="project-icon-link drive-icon"><i class="fab fa-google-drive"></i></a>
+                    <a href="${data.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link linkedin-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="${data.powerbiUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link powerbi-icon"><i class="fas fa-chart-bar"></i></a>
+                    <a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link github-icon"><i class="fab fa-github"></i></a>
+                    <a href="${data.driveUrl}" target="_blank" rel="noopener noreferrer" class="project-icon-link drive-icon"><i class="fab fa-google-drive"></i></a>
                 </div>`
                 : `<div class="cert-icons" style="justify-content:flex-start; margin-left:0; margin-top:0.8rem;">
-                    <a href="${data.linkedinUrl}" target="_blank" class="cert-icon-link linkedin-icon"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="${data.driveUrl}" target="_blank" class="cert-icon-link drive-icon"><i class="fab fa-google-drive"></i></a>
-                    <a href="${data.githubUrl}" target="_blank" class="cert-icon-link github-icon"><i class="fab fa-github"></i></a>
+                    <a href="${data.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link linkedin-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="${data.driveUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link drive-icon"><i class="fab fa-google-drive"></i></a>
+                    <a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="cert-icon-link github-icon"><i class="fab fa-github"></i></a>
                 </div>`;
             
             const contentHtml = type === 'project'
@@ -1663,9 +1631,7 @@
             
             const modalHTML = `
                 <div class="modal-split">
-                    <div class="gallery-container">
-                        ${buildGalleryUI(data.images, 0)}
-                    </div>
+                    ${buildGalleryUI(data.images, 0)}
                     <div class="modal-info">
                         <h2 class="modal-title">${isAr ? data.titleAr : data.titleEn}</h2>
                         ${contentHtml}
@@ -1677,20 +1643,16 @@
             document.getElementById('projectModal').style.display = 'flex';
             document.body.style.overflow = 'hidden';
             renderModalNavButtons();
-            if(data.images.length > 1) setTimeout(()=>renderThumbnails(data.images,0),50);
-        }
-        
+            if(data.images.length > 1) setTimeout(()=>renderThumbnails(data.images,0),50);}
         function openProjectModal(id) { renderModalContent('project', id); }
         function openCertModal(id) { renderModalContent('cert', id); }
-        
-        function closeModal() { 
-            document.getElementById('projectModal').style.display = 'none'; 
+        function closeModal() {
+            document.getElementById('projectModal').style.display = 'none';
+            document.getElementById('fullscreenViewer').style.display = 'none';
             document.body.style.overflow = 'auto'; 
             currentModalData = { images: [], currentIndex: 0, fullscreenImages: [], fullscreenCurrentIndex: 0 };
             currentModalType = null;
-            currentModalId = null;
-        }
-        
+            currentModalId = null;}
         function updateLanguageUI() {
             const isAr = currentLang === 'ar';
             setRTL(isAr);
@@ -1715,20 +1677,16 @@
             document.getElementById('contactTitle').innerHTML = isAr ? 'لنعمل معاً' : 'Let\'s work together';
             document.getElementById('contactSub').innerHTML = isAr ? 'متاح للعمل' : 'Available for work';
             document.getElementById('openToWork').innerHTML = isAr ? 'متاح للعمل' : 'Open to work';
-            document.getElementById('footer').innerHTML = isAr ? 'أحمد رجب · 2025' : 'Ahmed Ragab · 2025';
+            document.getElementById('footer').innerHTML = isAr ? 'أحمد الشــيخ' : 'Ahmed ElSheikh';
             document.querySelectorAll('.nav-link').forEach(btn => { if(btn.dataset.section) btn.innerHTML = {home:isAr?'🏠 الرئيسية':'🏠 Home', skills:isAr?'📊 المهارات':'📊 Skills', experience:isAr?'💼 الخبرات':'💼 Experience', certifications:isAr?'📜 الشهادات':'📜 Certifications', projects:isAr?'🚀 المشاريع':'🚀 Projects', contact:isAr?'📧 التواصل':'📧 Contact'}[btn.dataset.section]; });
             renderSkills(); renderExperience(); renderCertifications(); renderProjects();
             if(currentModalId && document.getElementById('projectModal').style.display === 'flex') {
-                renderModalContent(currentModalType, currentModalId);
-            }
-        }
-        
+                renderModalContent(currentModalType, currentModalId);}}
         function toggleLanguage() { currentLang = currentLang === 'ar' ? 'en' : 'ar'; updateLanguageUI(); }
         function setTheme(theme) { if(theme==='light') { document.body.classList.add('light'); localStorage.setItem('theme','light'); document.getElementById('themeToggle').innerHTML='☀️'; } else { document.body.classList.remove('light'); localStorage.setItem('theme','dark'); document.getElementById('themeToggle').innerHTML='🌙'; } }
         function toggleTheme() { setTheme(document.body.classList.contains('light') ? 'dark' : 'light'); }
         function loadSavedTheme() { setTheme(localStorage.getItem('theme') === 'light' ? 'light' : 'dark'); }
         function updateActiveNavLink() { const sections=['home','skills','experience','certifications','projects','contact']; const scrollPos=window.scrollY+100; for(let s of sections){ const el=document.getElementById(s); if(el && scrollPos>=el.offsetTop && scrollPos<el.offsetTop+el.offsetHeight){ document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active')); document.querySelector(`.nav-link[data-section="${s}"]`)?.classList.add('active'); break; } } }
-
         window.scrollToSection = scrollToSection;
         window.openProjectModal = openProjectModal;
         window.openCertModal = openCertModal;
@@ -1740,13 +1698,11 @@
         window.fullscreenPrevImage = fullscreenPrevImage;
         window.fullscreenNextImage = fullscreenNextImage;
         window.navigateModal = navigateModal;
-
         document.querySelectorAll('.nav-link').forEach(btn=>btn.addEventListener('click',()=>scrollToSection(btn.dataset.section)));
         document.getElementById('themeToggle').addEventListener('click',toggleTheme);
         document.getElementById('langBtn').addEventListener('click',toggleLanguage);
         window.addEventListener('scroll',updateActiveNavLink);
         window.onclick = e => { if(e.target===document.getElementById('projectModal')) closeModal(); };
-        
         loadSavedTheme();
         updateActiveNavLink();
         updateLanguageUI();
